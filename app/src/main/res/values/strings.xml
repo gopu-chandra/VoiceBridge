@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">VoiceBridge</string>
+    <string name="cd_mic_button">Start or stop recording</string>
+</resources>
